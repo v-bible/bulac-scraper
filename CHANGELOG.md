@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/v-bible/bulac-scraper/compare/v1.2.0...v1.2.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* bump packages ([cdcc002](https://github.com/v-bible/bulac-scraper/commit/cdcc002bda5a9ea60aab729c96e38c6a5294e1a2))
+
 ## [1.2.0](https://github.com/v-bible/bulac-scraper/compare/v1.1.1...v1.2.0) (2026-09-09)
 
 
